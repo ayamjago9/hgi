@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Video tutorial dan tautan unduhan APK Domino x8 (RP) v2.86.">
+  <meta name="description" content="Video tutorial dan tautan unduhan APK Domino x8 (RP) v2.86 Original.">
   <meta name="theme-color" content="#ffffff">
   <title>Download APK Domino x8 (RP)</title>
   <style>
@@ -87,6 +87,59 @@
       color: #777;
       text-decoration: none;
     }
+
+    .support {
+      margin: 28px 0 8px;
+      padding: 20px 18px;
+      border: 1px solid #e4ebf2;
+      border-radius: 12px;
+      background: #f7fafc;
+      text-align: center;
+    }
+    .support-icon {
+      width: 42px;
+      height: 42px;
+      margin: 0 auto 9px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #e8f1fa;
+      color: #267da5;
+      font-size: 21px;
+    }
+    .support h2 {
+      margin: 0 0 7px;
+      color: #34495e;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+    .support p {
+      max-width: 560px;
+      margin: 0 auto;
+      color: #657586;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    .support-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 14px;
+    }
+    .support-actions span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border: 1px solid #dce6ef;
+      border-radius: 999px;
+      background: #fff;
+      color: #36536d;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .2px;
+    }
     .footer {
       margin-top: 22px;
       padding-top: 12px;
@@ -120,20 +173,24 @@
       </div>
     </section>
 
-    <section class="downloads" id="download" aria-label="Daftar download APK">
-      <article class="download-item">
-        <h1>Download APK Domino x8 (RP) v2.86</h1>
-        <ul>
-          <li><a id="modified-link" href="GANTI_DENGAN_LINK_MEDIAFIRE_APK_V2861" target="_blank" rel="noopener noreferrer">Download MediaFire</a></li>
-        </ul>
-      </article>
-
+    <section class="downloads" id="download" aria-label="Download APK">
       <article class="download-item">
         <h1>Download APK Domino x8 (RP) v2.86 Original</h1>
         <ul>
-          <li><a id="original-link" href="GANTI_DENGAN_LINK_MEDIAFIRE_APK_ORIGINAL" target="_blank" rel="noopener noreferrer">Download MediaFire</a></li>
+          <li><a id="download-link" href="GANTI_DENGAN_LINK_MEDIAFIRE_ANDA" target="_blank" rel="noopener noreferrer">Download MediaFire</a></li>
         </ul>
       </article>
+    </section>
+
+
+    <section class="support" aria-label="Dukungan untuk channel YouTube">
+      <div class="support-icon" aria-hidden="true">♥</div>
+      <h2>Dukung Channel Kami</h2>
+      <p>Jika video ini bermanfaat, jangan lupa tekan tombol <strong>Like</strong> dan <strong>Subscribe</strong> channel YouTube kami. Dukungan Anda membantu kami terus menghadirkan tutorial dan pembaruan berikutnya.</p>
+      <div class="support-actions" aria-hidden="true">
+        <span>👍 LIKE VIDEO</span>
+        <span>🔔 SUBSCRIBE CHANNEL</span>
+      </div>
     </section>
 
     <footer class="footer">
@@ -143,33 +200,22 @@
 
   <script>
     /*
-      PENGATURAN LINK:
-      Ganti dua alamat di bawah dengan link MediaFire masing-masing.
-      Link pertama: APK Domino_V2861.apk yang sudah Anda upload.
-      Link kedua: APK Domino x8 (RP) v2.86 Original setelah diupload ke MediaFire.
-
-      Untuk menambahkan video:
-      Masukkan 11 karakter ID video YouTube ke YOUTUBE_VIDEO_ID.
-      Contoh URL: https://www.youtube.com/watch?v=AbCdEf12345
+      Ganti MEDIAFIRE_URL dengan link MediaFire APK yang sudah Anda upload.
+      Masukkan ID video YouTube pada YOUTUBE_VIDEO_ID.
+      Contoh URL video: https://www.youtube.com/watch?v=AbCdEf12345
       ID video: AbCdEf12345
     */
-    const MODIFIED_APK_URL = "GANTI_DENGAN_LINK_MEDIAFIRE_APK_V2861";
-    const ORIGINAL_APK_URL = "GANTI_DENGAN_LINK_MEDIAFIRE_APK_ORIGINAL";
+    const MEDIAFIRE_URL = "GANTI_DENGAN_LINK_MEDIAFIRE_ANDA";
     const YOUTUBE_VIDEO_ID = "";
 
-    function setDownloadLink(elementId, url) {
-      const link = document.getElementById(elementId);
-      if (/^https:\/\/(www\.)?mediafire\.com\/file\/[A-Za-z0-9]+\/?/i.test(url)) {
-        link.href = url;
-      } else {
-        link.removeAttribute("href");
-        link.classList.add("link-pending");
-        link.textContent = "Link MediaFire belum ditambahkan";
-      }
+    const downloadLink = document.getElementById("download-link");
+    if (/^https:\/\/(www\.)?mediafire\.com\/file\/[A-Za-z0-9]+\/?/i.test(MEDIAFIRE_URL)) {
+      downloadLink.href = MEDIAFIRE_URL;
+    } else {
+      downloadLink.removeAttribute("href");
+      downloadLink.classList.add("link-pending");
+      downloadLink.textContent = "Link MediaFire belum ditambahkan";
     }
-
-    setDownloadLink("modified-link", MODIFIED_APK_URL);
-    setDownloadLink("original-link", ORIGINAL_APK_URL);
 
     if (/^[A-Za-z0-9_-]{11}$/.test(YOUTUBE_VIDEO_ID)) {
       const iframe = document.createElement("iframe");
