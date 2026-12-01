@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Halaman informasi dan unduhan aplikasi Domino V2861.">
+  <meta name="theme-color" content="#102b46">
+  <title>Domino V2861 | Download APK</title>
+  <style>
+    :root {
+      --navy: #102b46;
+      --blue: #1769aa;
+      --blue-dark: #12558c;
+      --ink: #243447;
+      --muted: #667789;
+      --line: #e5ebf1;
+      --bg: #f4f7fa;
+      --white: #ffffff;
+      --green: #168653;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 15px 22px;
+    }
+    .topbar-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: .2px;
+    }
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: #ffffff;
+      color: var(--navy);
+      font-size: 25px;
+    }
+    .wrap {
+      width: min(100% - 32px, 920px);
+      margin: 34px auto 60px;
+    }
+    .intro { margin-bottom: 24px; }
+    h1 {
+      margin: 0 0 6px;
+      color: var(--navy);
+      font-size: clamp(29px, 5vw, 42px);
+      line-height: 1.15;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+      font-weight: 600;
+    }
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(16, 43, 70, .06);
+      overflow: hidden;
+      margin-top: 22px;
+    }
+    .panel-heading {
+      padding: 17px 21px;
+      border-bottom: 1px solid var(--line);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .panel-body { padding: 21px; }
+    .video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      border-radius: 10px;
+      background: #e9eff5;
+      display: block;
+    }
+    .video-placeholder {
+      aspect-ratio: 16 / 9;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #e8eef5, #dce7f1);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+    }
+    .play {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: white;
+      font-size: 24px;
+    }
+    .download-section { scroll-margin-top: 18px; }
+    .file-row {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fbfcfd;
+      margin-bottom: 18px;
+    }
+    .file-icon {
+      flex: 0 0 48px;
+      height: 48px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      background: #e8f1fa;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 13px;
+    }
+    .file-name { font-weight: 700; color: var(--ink); }
+    .file-meta { color: var(--muted); font-size: 13px; }
+    .download-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 56px;
+      padding: 14px 18px;
+      border-radius: 10px;
+      color: white;
+      background: var(--green);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 17px;
+      text-align: center;
+      transition: background .15s ease, transform .15s ease;
+    }
+    .download-btn:hover { background: #117347; transform: translateY(-1px); }
+    .download-btn.disabled {
+      background: #9aa7b3;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+    .small-note {
+      margin: 13px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .detail {
+      padding: 13px;
+      background: #f7f9fb;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    .detail-label {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 3px;
+    }
+    .detail-value { font-weight: 700; }
+    .notice {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-left: 4px solid #d59a28;
+      background: #fff9ed;
+      color: #72551e;
+      border-radius: 7px;
+      font-size: 13px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 24px 12px 0;
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(100% - 22px, 920px); margin-top: 24px; }
+      .topbar { padding: 12px 14px; }
+      .panel-body { padding: 15px; }
+      .panel-heading { padding: 14px 16px; }
+      .details { grid-template-columns: 1fr; gap: 8px; }
+      .subtitle { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-icon" aria-hidden="true">🎲</div>
+      <div>DOMINO V2861</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1>Domino V2861</h1>
+      <p class="subtitle">Website Download Aplikasi Domino RP Versi 2.86 Speeder</p>
+    </section>
+
+    <section class="panel" aria-labelledby="video-title">
+      <div class="panel-heading" id="video-title">Video Tutorial</div>
+      <div class="panel-body" id="video-container">
+        <div class="video-placeholder">
+          <div>
+            <div class="play" aria-hidden="true">▶</div>
+            <strong>Video tutorial akan ditampilkan di sini</strong>
+            <div style="font-size:13px;margin-top:5px">Tambahkan ID video YouTube pada pengaturan di file index.html.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel download-section" id="download" aria-labelledby="download-title">
+      <div class="panel-heading" id="download-title">Download APK (Versi 2.86)</div>
+      <div class="panel-body">
+        <div class="file-row">
+          <div class="file-icon" aria-hidden="true">APK</div>
+          <div>
+            <div class="file-name">Domino_V2861.apk</div>
+            <div class="file-meta">Android APK · 189,23 MB</div>
+          </div>
+        </div>
+
+        <a id="download-button" class="download-btn disabled" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">
+          <span aria-hidden="true">⬇</span> DOWNLOAD VIA MEDIAFIRE
+        </a>
+        <p class="small-note">Tombol akan aktif setelah tautan MediaFire dimasukkan ke pengaturan website.</p>
+
+        <div class="details">
+          <div class="detail">
+            <span class="detail-label">Nama file</span>
+            <span class="detail-value">Domino_V2861.apk</span>
+          </div>
+          <div class="detail">
+            <span class="detail-label">Versi</span>
+            <span class="detail-value">2.86</span>
+          </div>
+          <div class="detail">
+            <span class="detail-label">Ukuran</span>
+            <span class="detail-value">189,23 MB</span>
+          </div>
+        </div>
+
+        <div class="notice">
+          Unduh dan instal hanya jika Anda mempercayai sumber aplikasi. Android dapat meminta konfirmasi sebelum memasang aplikasi dari luar Google Play. Periksa izin aplikasi sebelum melanjutkan.
+        </div>
+      </div>
+    </section>
+
+    <footer>© <span id="year"></span> Domino V2861 · Halaman informasi dan unduhan</footer>
+  </main>
+
+  <script>
+    /*
+      PENGATURAN WEBSITE:
+      1. Ganti URL di bawah dengan link MediaFire hasil Copy Link.
+      2. Masukkan ID video YouTube pada YOUTUBE_VIDEO_ID.
+         Contoh URL video: https://www.youtube.com/watch?v=AbCdEf12345
+         ID videonya: AbCdEf12345
+      3. Simpan perubahan lalu buka kembali website.
+    */
+    const MEDIAFIRE_URL = "GANTI_DENGAN_LINK_MEDIAFIRE_ANDA";
+    const YOUTUBE_VIDEO_ID = "";
+
+    const downloadButton = document.getElementById("download-button");
+    const isMediaFireUrl = /^https:\/\/(www\.)?mediafire\.com\/.+/i.test(MEDIAFIRE_URL);
+
+    if (isMediaFireUrl) {
+      downloadButton.href = MEDIAFIRE_URL;
+      downloadButton.classList.remove("disabled");
+      downloadButton.removeAttribute("aria-disabled");
+      downloadButton.querySelector(".small-note");
+    }
+
+    if (/^[A-Za-z0-9_-]{11}$/.test(YOUTUBE_VIDEO_ID)) {
+      const container = document.getElementById("video-container");
+      const iframe = document.createElement("iframe");
+      iframe.className = "video-frame";
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + YOUTUBE_VIDEO_ID;
+      iframe.title = "Video tutorial Domino V2861";
+      iframe.loading = "lazy";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      container.replaceChildren(iframe);
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
