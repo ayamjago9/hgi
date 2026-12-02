@@ -3,230 +3,190 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Video tutorial dan tautan unduhan APK Domino x8 (RP) v2.86 Original.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Download APK Domino x8 (RP)</title>
+  <meta name="description" content="Download APK Domino x8 (RP) Original.">
+  <meta name="theme-color" content="#eafff0">
+  <title>Higgs Games - Download APK</title>
   <style>
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
       background: #fff;
-      color: #303943;
+      color: #343b40;
       font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
+      line-height: 1.55;
       -webkit-text-size-adjust: 100%;
     }
-    main {
-      width: min(100% - 28px, 920px);
-      margin: 22px auto 48px;
-    }
-    .video-wrap {
-      width: 100%;
-      max-width: 720px;
+    .page {
+      width: min(100%, 780px);
       margin: 0 auto;
+      padding: 0 14px 30px;
     }
-    .video, .video-placeholder {
-      width: 100%;
-      aspect-ratio: 16 / 9;
+    .brand {
       display: block;
-      border: 0;
-      background: #111;
-    }
-    .video-placeholder {
-      display: grid;
-      place-items: center;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    .play {
-      width: 58px;
-      height: 58px;
-      display: grid;
-      place-items: center;
-      margin: 0 auto 10px;
-      background: #e62117;
-      border-radius: 14px;
-      font-size: 25px;
-    }
-    .downloads {
-      margin-top: 22px;
-      padding-top: 18px;
-      border-top: 1px solid #e6e6e6;
+      width: 100%;
+      max-width: 722px;
+      height: auto;
+      margin: 0 auto 24px;
     }
     .download-item {
-      margin: 0 0 30px;
-      scroll-margin-top: 14px;
+      padding: 0 0 23px;
+      margin: 0 0 23px;
+      border-bottom: 1px solid #e8ece9;
+      scroll-margin-top: 12px;
     }
-    h1 {
+    .download-title {
       margin: 0 0 13px;
-      color: #3e4650;
-      font-size: clamp(20px, 5vw, 25px);
-      line-height: 1.35;
+      color: #343b40;
+      font-size: clamp(19px, 4.7vw, 23px);
       font-weight: 700;
+      line-height: 1.35;
     }
-    ul {
-      margin: 0;
-      padding-left: 27px;
+    .button-wrap {
+      width: 100%;
+      max-width: 390px;
+      margin: 0 auto;
+      padding: 0 3px 5px;
     }
-    li {
-      margin: 7px 0;
-      padding-left: 2px;
-      overflow-wrap: anywhere;
-      font-size: 16px;
-    }
-    a {
-      color: #267da5;
-      text-decoration: underline;
-      text-underline-offset: 2px;
-      overflow-wrap: anywhere;
-    }
-    a:hover { color: #155d80; }
-    .link-pending {
-      color: #777;
+    .download-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 58px;
+      padding: 12px 20px;
+      color: #fff;
+      background: linear-gradient(180deg, #ffd96b 0%, #ffb329 48%, #ed8800 100%);
+      border: 2px solid #e58a00;
+      border-radius: 15px;
+      clip-path: polygon(6% 0, 94% 0, 100% 50%, 94% 100%, 6% 100%, 0 50%);
+      box-shadow: 0 4px 0 #c96e00;
       text-decoration: none;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: .25px;
+      text-shadow: 0 1px 2px rgba(112, 61, 0, .4);
+      -webkit-tap-highlight-color: transparent;
+      transition: filter .12s ease, transform .12s ease;
     }
-
+    .download-button:hover { color: #fff; filter: brightness(1.04); }
+    .download-button:active {
+      transform: translateY(2px);
+      filter: brightness(.98);
+    }
+    .download-icon {
+      width: 24px;
+      height: 24px;
+      flex: 0 0 24px;
+      fill: currentColor;
+    }
     .support {
-      margin: 28px 0 8px;
-      padding: 20px 18px;
-      border: 1px solid #e4ebf2;
-      border-radius: 12px;
-      background: #f7fafc;
+      margin: 30px 0 0;
+      padding: 18px 8px 0;
+      border-top: 1px solid #e8ece9;
       text-align: center;
     }
-    .support-icon {
-      width: 42px;
-      height: 42px;
-      margin: 0 auto 9px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: #e8f1fa;
-      color: #267da5;
-      font-size: 21px;
-    }
-    .support h2 {
-      margin: 0 0 7px;
-      color: #34495e;
+    .support-title {
+      margin: 0 0 6px;
+      color: #176d56;
       font-size: 18px;
-      line-height: 1.35;
+      font-weight: 700;
     }
-    .support p {
+    .support-text {
       max-width: 560px;
       margin: 0 auto;
-      color: #657586;
+      color: #69756f;
       font-size: 14px;
-      line-height: 1.65;
+      line-height: 1.6;
     }
-    .support-actions {
+    .support-tags {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
       gap: 9px;
-      margin-top: 14px;
+      margin-top: 12px;
     }
-    .support-actions span {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 12px;
-      border: 1px solid #dce6ef;
-      border-radius: 999px;
-      background: #fff;
-      color: #36536d;
+    .support-tags span {
+      color: #287456;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: .2px;
     }
     .footer {
-      margin-top: 22px;
-      padding-top: 12px;
-      border-top: 1px solid #eee;
-      color: #888;
-      font-size: 12px;
+      margin-top: 18px;
+      color: #98a09b;
+      font-size: 11px;
+      text-align: center;
     }
-    @media (min-width: 700px) {
-      main { margin-top: 28px; }
-      .downloads { margin-top: 24px; padding-top: 20px; }
-      .download-item { margin-bottom: 34px; }
-      li { font-size: 17px; }
-    }
-    @media (max-width: 380px) {
-      main { width: calc(100% - 22px); margin-top: 12px; }
-      h1 { font-size: 19px; }
-      li { font-size: 15px; }
+    @media (max-width: 420px) {
+      .page { padding: 0 11px 25px; }
+      .brand { margin-bottom: 20px; }
+      .download-item { padding-bottom: 19px; margin-bottom: 20px; }
+      .download-title { font-size: 19px; }
+      .download-button { min-height: 55px; font-size: 16px; }
     }
   </style>
 </head>
 <body>
-  <main>
-    <section class="video-wrap" aria-label="Video tutorial">
-      <div id="video-container">
-        <div class="video-placeholder">
-          <div>
-            <div class="play" aria-hidden="true">▶</div>
-            <strong>Video tutorial YouTube</strong>
-          </div>
-        </div>
-      </div>
-    </section>
+  <main class="page">
+    <!-- Banner Higgs Games dari gambar yang Anda berikan -->
+    <header>
+      <img
+        class="brand"
+        src="data:image/jpeg;base64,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"
+        alt="Higgs Games"
+        width="722"
+        height="95"
+      >
+    </header>
 
-    <section class="downloads" id="download" aria-label="Download APK">
-      <article class="download-item">
-        <h1>Download APK Domino x8 (RP) v2.87 Original</h1>
-        <ul>
-          <li><a id="download-link" href="https://www.mediafire.com/file/64140wqxtev7vtr/Domino_V2861.apk/file" target="_blank" rel="noopener noreferrer">Klik disini untuk Download APK</a></li>
-        </ul>
+    <section id="download" aria-label="Daftar download APK">
+      <article class="download-item" id="apk-v287">
+        <h1 class="download-title">APK Domino x8 (RP) v2.87 Original</h1>
+        <div class="button-wrap">
+          <a class="download-button"
+             href="https://www.mediafire.com/file/64140wqxtev7vtr/Domino_V2861.apk/file"
+             target="_blank" rel="noopener noreferrer">
+            <svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 20h14v-2H5v2zm7-18a1 1 0 0 0-1 1v9.17l-3.59-3.58L6 10l6 6 6-6-1.41-1.41L13 12.17V3a1 1 0 0 0-1-1z"/>
+            </svg>
+            DOWNLOAD APK
+          </a>
+        </div>
+      </article>
+
+      <article class="download-item" id="apk-v286">
+        <h2 class="download-title">APK Domino x8 (RP) v2.86 Original</h2>
+        <div class="button-wrap">
+          <a class="download-button"
+             href="https://www.mediafire.com/file/64140wqxtev7vtr/Domino_V2861.apk/file"
+             target="_blank" rel="noopener noreferrer">
+            <svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 20h14v-2H5v2zm7-18a1 1 0 0 0-1 1v9.17l-3.59-3.58L6 10l6 6 6-6-1.41-1.41L13 12.17V3a1 1 0 0 0-1-1z"/>
+            </svg>
+            DOWNLOAD APK
+          </a>
+        </div>
       </article>
     </section>
 
-
-    <section class="support" aria-label="Dukungan untuk channel YouTube">
-      <div class="support-icon" aria-hidden="true">♥</div>
-      <h2>Dukung Channel Kami</h2>
-      <p>Jika video ini bermanfaat, jangan lupa tekan tombol <strong>Like</strong> dan <strong>Subscribe</strong> channel YouTube kami. Dukungan Anda membantu kami terus menghadirkan tutorial dan pembaruan berikutnya.</p>
-      <div class="support-actions" aria-hidden="true">
+    <section class="support" aria-label="Dukungan channel YouTube">
+      <h2 class="support-title">Dukung Channel Kami</h2>
+      <p class="support-text">
+        Jangan lupa Like video YouTube dan Subscribe channel kami.
+        Terima kasih atas dukungan Anda!
+      </p>
+      <div class="support-tags" aria-hidden="true">
         <span>👍 LIKE VIDEO</span>
+        <span>·</span>
         <span>🔔 SUBSCRIBE CHANNEL</span>
       </div>
     </section>
 
     <footer class="footer">
-      Pastikan file diunduh dari tautan yang benar. Periksa file dan izin aplikasi sebelum memasangnya.
+      Pastikan Anda mengunduh file dari tautan yang benar dan memeriksa file sebelum memasangnya.
     </footer>
   </main>
-
-  <script>
-    /*
-      Ganti MEDIAFIRE_URL dengan link MediaFire APK yang sudah Anda upload.
-      Masukkan ID video YouTube pada YOUTUBE_VIDEO_ID.
-      Contoh URL video: https://www.youtube.com/watch?v=2Utlc2FHI1Y
-      ID video: 2Utlc2FHI1Y
-    */
-    const MEDIAFIRE_URL = "https://www.mediafire.com/file/64140wqxtev7vtr/Domino_V2861.apk/file";
-    const YOUTUBE_VIDEO_ID = "2Utlc2FHI1Y";
-
-    const downloadLink = document.getElementById("download-link");
-    if (/^https:\/\/(www\.)?mediafire\.com\/file\/[A-Za-z0-9]+\/?/i.test(MEDIAFIRE_URL)) {
-      downloadLink.href = MEDIAFIRE_URL;
-    } else {
-      downloadLink.removeAttribute("href");
-      downloadLink.classList.add("link-pending");
-      downloadLink.textContent = "Link MediaFire belum ditambahkan";
-    }
-
-    if (/^[A-Za-z0-9_-]{11}$/.test(YOUTUBE_VIDEO_ID)) {
-      const iframe = document.createElement("iframe");
-      iframe.className = "video";
-      iframe.src = "https://www.youtube-nocookie.com/embed/" + YOUTUBE_VIDEO_ID;
-      iframe.title = "Video tutorial Domino x8 (RP)";
-      iframe.loading = "lazy";
-      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-      iframe.allowFullscreen = true;
-      document.getElementById("video-container").replaceChildren(iframe);
-    }
-  </script>
 </body>
 </html>
